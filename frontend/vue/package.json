@@ -1,0 +1,22 @@
+{
+  "name": "snack-sales-frontend",
+  "version": "1.0.0",
+  "description": "零食销售管理系统前端",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.2.0",
+    "vue-router": "^4.0.0",
+    "axios": "^1.4.0",
+    "echarts": "^5.4.0",
+    "element-plus": "^2.3.0",
+    "@element-plus/icons-vue": "^2.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.2.0",
+    "vite": "^4.3.0"
+  }
+}
