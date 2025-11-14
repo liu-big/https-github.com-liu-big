@@ -1,6 +1,10 @@
 # 零食销售管理系统
 
 一个基于 Python、SQLite、ECharts 和 Vue3 的零食销售管理系统，实现了销售数据的采集、处理、分析和可视化全流程。
+<img width="2559" height="1248" alt="image" src="https://github.com/user-attachments/assets/8b4cc40d-980a-41dc-9a53-df30c8ec9168" />
+<img width="2549" height="1251" alt="image" src="https://github.com/user-attachments/assets/2e18f325-f6e3-4cda-acb3-74b3790038b5" />
+<img width="2526" height="1167" alt="image" src="https://github.com/user-attachments/assets/c2878d78-ff5e-4153-9440-9cf8ea17328e" />
+
 
 ## 系统架构
 
